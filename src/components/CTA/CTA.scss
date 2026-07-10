@@ -1,0 +1,71 @@
+.cta {
+  padding-top: 3rem;
+}
+
+.cta__panel {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2rem, 6vw, 4.5rem);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 8px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(0, 178, 255, 0.26), transparent 28rem),
+    linear-gradient(135deg, rgba(0, 178, 255, 0.13), rgba(255, 152, 31, 0.1)),
+    rgba(17, 17, 24, 0.92);
+  box-shadow: var(--shadow);
+
+  h2 {
+    margin: 0.8rem auto 1rem;
+    max-width: 780px;
+    font-size: clamp(2.1rem, 5vw, 4rem);
+    line-height: 1.04;
+  }
+
+  p {
+    max-width: 560px;
+    margin: 0 auto;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+}
+
+.cta__mark {
+  position: absolute;
+  right: clamp(1rem, 5vw, 4rem);
+  bottom: -4rem;
+  width: 12rem;
+  height: 12rem;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  &::before {
+    top: 50%;
+    left: -2rem;
+    right: -2rem;
+    height: 2px;
+  }
+
+  &::after {
+    top: -2rem;
+    bottom: -2rem;
+    left: 50%;
+    width: 2px;
+  }
+}
+
+.cta__actions {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
