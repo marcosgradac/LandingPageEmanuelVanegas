@@ -2,6 +2,7 @@ import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import PlayArrowIcon from '@mui/icons-material/PlayArrow';
 import CheckCircleOutlinedIcon from '@mui/icons-material/CheckCircleOutlined';
 import { Button } from '@mui/material';
+import { whatsappLink } from '../../config/contact';
 
 const Hero = () => (
   <section id="inicio" className="hero section">
@@ -15,10 +16,10 @@ const Hero = () => (
           Aprende los conceptos esenciales para leer el mercado, gestionar el riesgo y empezar con una base solida.
         </p>
         <div className="hero__actions">
-          <Button href="#contacto" variant="contained" endIcon={<ArrowForwardIcon />}>
+          <Button href={whatsappLink} target="_blank" rel="noreferrer" variant="contained" endIcon={<ArrowForwardIcon />}>
             Comenzar ahora
           </Button>
-          <Button href="#proyectos" variant="outlined" startIcon={<PlayArrowIcon />}>
+          <Button href="#curso" variant="outlined" startIcon={<PlayArrowIcon />}>
             Ver programa
           </Button>
         </div>

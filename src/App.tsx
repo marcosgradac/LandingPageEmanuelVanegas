@@ -1,14 +1,9 @@
 import { ThemeProvider, createTheme } from '@mui/material/styles';
 import CssBaseline from '@mui/material/CssBaseline';
-import Navbar from './components/Navbar/Navbar';
+import PromoBanner from './components/PromoBanner/PromoBanner';
 import Hero from './components/Hero/Hero';
-import Stats from './components/Stats/Stats';
-import Services from './components/Services/Services';
-import Projects from './components/Projects/Projects';
-import Process from './components/Process/Process';
-import Differential from './components/Differential/Differential';
-import Testimonials from './components/Testimonials/Testimonials';
-import CTA from './components/CTA/CTA';
+import CourseOffer from './components/CourseOffer/CourseOffer';
+import ResultsGallery from './components/ResultsGallery/ResultsGallery';
 import Footer from './components/Footer/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp/FloatingWhatsApp';
 
@@ -16,10 +11,10 @@ const theme = createTheme({
   palette: {
     mode: 'dark',
     primary: {
-      main: '#00b2ff',
+      main: '#7c4dff',
     },
     secondary: {
-      main: '#ff981f',
+      main: '#348cff',
     },
     background: {
       default: '#07070a',
@@ -38,16 +33,11 @@ function App() {
   return (
     <ThemeProvider theme={theme}>
       <CssBaseline />
-      <Navbar />
+      <PromoBanner />
       <main>
         <Hero />
-        <Stats />
-        <Services />
-        <Projects />
-        <Process />
-        <Differential />
-        <Testimonials />
-        <CTA />
+        <CourseOffer />
+        <ResultsGallery />
       </main>
       <Footer />
       <FloatingWhatsApp />

@@ -4,7 +4,9 @@ export const contactInfo = {
   whatsapp: WHATSAPP_NUMBER,
   email: '',
   instagram: '@creactivo_rio3',
-  location: '',
+  location: 'Online',
+  message: 'Hola, quiero informacion sobre el Seminario de Trading Basico y la oferta disponible.',
 };
 
-export const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=Hola%20CREACTIVO,%20quiero%20informacion%20sobre%20el%20seminario%20de%20trading.`;
+export const whatsappLink = `https://wa.me/${contactInfo.whatsapp}?text=${encodeURIComponent(contactInfo.message)}`;
+
